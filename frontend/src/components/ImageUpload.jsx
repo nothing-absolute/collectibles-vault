@@ -164,13 +164,11 @@ export default function ImageUpload({ onItemCreated }) {
               >
                 {/* Image Thumbnail */}
                 {upload.file && (
-                    {upload.file && (
-                      <img
-                        src={URL.createObjectURL(upload.file)}
-                        alt="Uploaded"
-                        className="w-20 h-20 object-cover rounded-lg"
-                      />
-                    )}
+                  <img
+                    src={URL.createObjectURL(upload.file)}
+                    alt="Uploaded"
+                    className="w-20 h-20 object-cover rounded-lg"
+                  />
                 )}
                 
                 {/* Content */}
